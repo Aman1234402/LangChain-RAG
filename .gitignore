@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.log
+
+# Virtual environments
+.venv/
+
+# Local environment/credentials
+.env
+.env.*
+!.env.example
+
+# Local databases and vector stores
+chroma_db/
+chroma-db/
+
+# IDE/editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

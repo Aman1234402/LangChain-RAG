@@ -1,0 +1,458 @@
+STUDY NOTES
+
+1. PYTHON
+
+Python is a high-level programming language that is easy to learn and widely used in software development, data science, machine learning, automation, and web development.
+
+Variables:
+A variable is used to store data in a program.
+
+Example:
+name = "John"
+age = 25
+
+Common Python data types:
+- int: stores whole numbers
+- float: stores decimal numbers
+- str: stores text
+- list: stores multiple values
+- tuple: stores ordered immutable values
+- dict: stores key-value pairs
+- set: stores unique values
+- bool: stores True or False
+
+Conditional statements:
+Conditional statements are used to execute code based on a condition.
+
+Example:
+if age >= 18:
+    print("Adult")
+else:
+    print("Minor")
+
+Loops:
+Loops are used to repeat a block of code.
+
+The for loop is commonly used when we know the number of iterations.
+
+Example:
+for i in range(5):
+    print(i)
+
+The while loop continues executing as long as a condition is true.
+
+Example:
+while count < 5:
+    print(count)
+    count += 1
+
+2. DATA STRUCTURES
+
+A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.
+
+List:
+A list is an ordered and mutable collection.
+
+Example:
+numbers = [10, 20, 30, 40]
+
+Tuple:
+A tuple is an ordered collection that cannot be changed after creation.
+
+Example:
+numbers = (10, 20, 30)
+
+Dictionary:
+A dictionary stores data in key-value pairs.
+
+Example:
+student = {
+    "name": "John",
+    "age": 20
+}
+
+Set:
+A set stores unique values and does not maintain duplicate elements.
+
+Example:
+numbers = {10, 20, 30, 20}
+
+The duplicate 20 is stored only once.
+
+
+3. FUNCTIONS
+
+A function is a reusable block of code designed to perform a specific task.
+
+Example:
+
+def add(a, b):
+    return a + b
+
+result = add(10, 20)
+
+Functions help make programs easier to understand, maintain, and reuse.
+
+A function can accept parameters and can return a value.
+
+
+4. OBJECT-ORIENTED PROGRAMMING
+
+Object-oriented programming, commonly called OOP, is a programming approach based on objects and classes.
+
+Class:
+A class is a blueprint for creating objects.
+
+Object:
+An object is an instance of a class.
+
+Example:
+
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+student1 = Student("John", 20)
+
+Important concepts of OOP include:
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+
+
+5. DATABASE
+
+A database is an organized collection of data.
+
+A relational database stores data in tables. A table contains rows and columns.
+
+SQL stands for Structured Query Language.
+
+SQL is used to:
+- Create databases and tables
+- Insert data
+- Retrieve data
+- Update data
+- Delete data
+
+Example:
+
+SELECT name, age
+FROM students
+WHERE age > 18;
+
+This query retrieves the name and age of students whose age is greater than 18.
+
+6. MACHINE LEARNING
+
+Machine learning is a branch of artificial intelligence in which computers learn patterns from data and use those patterns to make predictions or decisions.
+
+The basic machine learning process is:
+
+1. Collect data
+2. Clean the data
+3. Prepare the data
+4. Split the data
+5. Train the model
+6. Evaluate the model
+7. Make predictions
+
+Features:
+Features are the input variables used by a machine learning model.
+
+Label:
+A label is the expected output that the model tries to predict.
+
+Example:
+
+If we want to predict house prices:
+
+Features:
+- Area
+- Number of bedrooms
+- Location
+- Age of the house
+
+Label:
+- House price
+
+
+7. TYPES OF MACHINE LEARNING
+
+Supervised Learning:
+In supervised learning, the model learns from data that contains input values and known outputs.
+
+Examples:
+- House price prediction
+- Spam detection
+- Sentiment classification
+
+Two common supervised learning tasks are classification and regression.
+
+Classification:
+Classification predicts a category or class.
+
+Example:
+An email can be classified as:
+- Spam
+- Not Spam
+
+Regression:
+Regression predicts a numerical value.
+
+Example:
+Predicting the price of a house.
+
+Unsupervised Learning:
+In unsupervised learning, the data does not contain predefined labels.
+
+The model tries to discover patterns or groups in the data.
+
+Example:
+Customer segmentation.
+
+Reinforcement Learning:
+In reinforcement learning, an agent learns by interacting with an environment.
+
+The agent receives rewards for desirable actions and penalties for undesirable actions.
+
+Example:
+Training an AI agent to play a game.
+
+8. NATURAL LANGUAGE PROCESSING
+
+Natural Language Processing, or NLP, is a field of artificial intelligence that helps computers understand and process human language.
+
+Common NLP tasks include:
+
+- Text classification
+- Sentiment analysis
+- Text summarization
+- Machine translation
+- Question answering
+- Named entity recognition
+- Text generation
+
+Example:
+
+Input:
+"I really enjoyed this movie."
+
+Sentiment:
+Positive
+
+9. TEXT PREPROCESSING
+
+Text preprocessing is the process of cleaning and preparing text before using it in an NLP system.
+
+Common preprocessing steps include:
+
+1. Convert text to lowercase
+2. Remove unnecessary punctuation
+3. Remove extra spaces
+4. Tokenization
+5. Remove stop words
+6. Stemming or lemmatization
+
+Example:
+
+Original:
+"Python IS a Powerful Programming Language!"
+
+After lowercase:
+"python is a powerful programming language"
+
+
+10. TOKENIZATION
+
+Tokenization means breaking text into smaller units called tokens.
+
+Example:
+
+Sentence:
+"Python is easy to learn."
+
+Word tokens:
+["Python", "is", "easy", "to", "learn"]
+
+Tokenization is an important step in many NLP applications.
+
+11. STOP WORDS
+
+Stop words are common words that may not provide much useful information for some NLP tasks.
+
+Examples:
+- the
+- is
+- a
+- an
+- and
+- of
+- to
+
+For example:
+
+"The cat is sitting on the table."
+
+After removing some stop words:
+
+"cat sitting table"
+
+12. TF-IDF
+
+
+TF-IDF stands for Term Frequency-Inverse Document Frequency.
+
+It is a technique used to convert text into numerical values.
+
+TF measures how frequently a word appears in a document.
+
+IDF measures how important a word is across multiple documents.
+
+A word that appears frequently in one document but rarely in other documents can receive a higher TF-IDF value.
+
+TF-IDF is commonly used for text classification and information retrieval.
+
+13. NEURAL NETWORKS
+
+A neural network is a machine learning model inspired by the structure of the human brain.
+
+A basic neural network contains:
+
+- Input layer
+- Hidden layers
+- Output layer
+
+Each neuron receives inputs, performs calculations, and passes information to the next layer.
+
+Deep learning uses neural networks with multiple hidden layers.
+
+14. TRAINING AND TESTING DATA
+
+A dataset is commonly divided into training and testing data.
+
+Training data is used to teach the machine learning model.
+
+Testing data is used to evaluate how well the trained model performs on unseen data.
+
+For example:
+
+80% of the data can be used for training.
+
+20% of the data can be used for testing.
+
+The exact split can vary depending on the project and dataset.
+
+
+15. MODEL EVALUATION
+
+Model evaluation is used to measure how well a machine learning model performs.
+
+Common classification metrics include:
+
+Accuracy:
+The percentage of predictions that are correct.
+
+Precision:
+Measures how many predicted positive results are actually positive.
+
+Recall:
+Measures how many actual positive results were correctly identified.
+
+F1 Score:
+Combines precision and recall into a single metric.
+
+Different metrics are useful for different problems, so accuracy alone may not always be sufficient.
+
+16. IMPORTANT MACHINE LEARNING LIBRARIES
+
+NumPy:
+Used for numerical operations and working with arrays.
+
+Pandas:
+Used for data manipulation and analysis.
+
+Matplotlib:
+Used for creating charts and visualizations.
+
+Scikit-learn:
+Provides many machine learning algorithms and preprocessing tools.
+
+TensorFlow:
+A framework commonly used for machine learning and deep learning.
+
+PyTorch:
+A machine learning framework commonly used for deep learning and research.
+
+
+17. IMPORTANT CONCEPTS TO REMEMBER
+
+Machine Learning:
+Learning patterns from data to make predictions or decisions.
+
+Feature:
+An input variable used by a model.
+
+Label:
+The expected output.
+
+Model:
+A mathematical or computational representation learned from data.
+
+Training:
+The process of teaching a model using data.
+
+Prediction:
+The output produced by a trained model.
+
+Dataset:
+A collection of data used for analysis or machine learning.
+
+NLP:
+Technology used to process and understand human language.
+
+Token:
+A smaller unit of text produced during tokenization.
+
+Algorithm:
+A set of steps used to solve a problem.
+
+
+18. SIMPLE MACHINE LEARNING WORKFLOW
+
+Problem:
+Predict whether a movie review is positive or negative.
+
+Step 1:
+Collect movie reviews.
+
+Step 2:
+Clean the text.
+
+Step 3:
+Convert the text into numerical features.
+
+Step 4:
+Split the dataset into training and testing data.
+
+Step 5:
+Train a classification model.
+
+Step 6:
+Test the model.
+
+Step 7:
+Calculate evaluation metrics.
+
+Step 8:
+Use the trained model to classify new reviews.
+
+Example:
+
+Input:
+"This movie was excellent and entertaining."
+
+Output:
+positive
